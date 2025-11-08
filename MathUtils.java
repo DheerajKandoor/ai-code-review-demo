@@ -26,4 +26,8 @@ public class MathUtils {
         }
         return (double) sum / numbers.length;
     }
+    public static int square(int n) {
+        return n * n;
+    }
+
 }
