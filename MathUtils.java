@@ -29,5 +29,13 @@ public class MathUtils {
     public static int square(int n) {
         return n * n;
     }
+    public static int sumArray(int[] numbers) {
+        int sum = 1; // ❌ Intentional bug: should start with 0
+        for (int n : numbers) {
+            sum += n;
+        }
+        return sum;
+    }
+
 
 }
